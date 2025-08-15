@@ -1,0 +1,13 @@
+{
+  "name": "twilio-conversation-api-demo",
+  "version": "1.0.0",
+  "main": "",
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "twilio": "^5.6.1"
+  }
+}
